@@ -4182,7 +4182,7 @@ body.ze-pause-active #pause {
 body > .ze-pause-root {
   position: fixed;
   inset: 0;
-  z-index: 9999;
+  z-index: 70; /* below app windows (~100) — never obscure dialogs */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -6829,4 +6829,19 @@ body > .ze-pause-root .ze-sat-inner {
 /* Natural weapon rows share the weapon-item look with a claw accent */
 .slazero2 .natural-weapon-item {
   border-left: 3px solid #9a9a00;
+}
+
+/* ── V2.0.2: species art in the Operative Generator ──────────────────────── */
+.race-card .rc-art {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--sz2-steel);
+  display: block;
+  margin: 0 auto;
+}
+.race-card.selected .rc-art {
+  border-color: var(--sz2-yellow);
+  box-shadow: 0 0 12px rgba(227, 227, 0, 0.4);
 }
