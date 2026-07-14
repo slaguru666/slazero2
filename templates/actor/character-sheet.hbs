@@ -59,7 +59,7 @@
 					<option value="brainwaster"{{#if (eq raceStr "brainwaster")}}selected{{/if}}>Brain Waster</option>
 					<option value="stormer"    {{#if (eq raceStr "stormer")}}selected{{/if}}>Stormer (313 Malice)</option>
 					<option value="shaktar"    {{#if (eq raceStr "shaktar")}}selected{{/if}}>Shaktar</option>
-					<option value="wraith"     {{#if (eq raceStr "wraith")}}selected{{/if}}>Wraith Raider</option>
+					<option value="wraithraider" {{#if (eq raceStr "wraithraider")}}selected{{/if}}>Wraith Raider</option>
 					<option value="frother"    {{#if (eq raceStr "frother")}}selected{{/if}}>Frother</option>
 					<option value="vevaphon"   {{#if (eq raceStr "vevaphon")}}selected{{/if}}>Stormer Vevaphon</option>
 				</select>
@@ -602,6 +602,29 @@
 				<div class="weapons-section">
 					<h2 class="section-header"><i class="fas fa-fist-raised"></i> Melee Weapons</h2>
 				<div class="weapon-list">
+					{{#each naturalWeapons}}
+						<div class="weapon-item natural-weapon-item" data-item-id="{{this._id}}">
+							<img class="weapon-img" src="{{this.img}}" width="36" height="36"/>
+							<div class="weapon-info">
+								<div class="weapon-name-row">
+									<span class="weapon-name">{{this.name}}</span>
+									<span class="weapon-type-badge melee">NATURAL</span>
+								</div>
+								<div class="weapon-stats-row">
+									<span class="weapon-stat"><strong>DMG</strong> {{this.system.naturalWeaponDamage}}</span>
+									<span class="weapon-stat"><strong>AP</strong> {{this.system.naturalWeaponAP}}</span>
+									<span class="weapon-stat"><strong>ROF</strong> {{this.system.naturalWeaponROF}}</span>
+									<span class="weapon-stat">always armed</span>
+								</div>
+							</div>
+							<div class="weapon-actions">
+								<button type="button" class="natural-weapon-roll-btn weapon-roll-btn" data-item-id="{{this._id}}"
+										title="Strike: STR + Melee | DMG {{this.system.naturalWeaponDamage}}, AP {{this.system.naturalWeaponAP}}, ROF {{this.system.naturalWeaponROF}}">
+									<i class="fas fa-paw-claws"></i> STRIKE
+								</button>
+							</div>
+						</div>
+					{{/each}}
 					{{#each meleeWeapons}}
 						<div class="weapon-item" data-item-id="{{this._id}}">
 							<img class="weapon-img" src="{{this.img}}" width="36" height="36"/>
@@ -633,7 +656,7 @@
 							</div>
 						</div>
 					{{/each}}
-					{{#unless meleeWeapons.length}}
+					{{#unless (or meleeWeapons.length naturalWeapons.length)}}
 						<div class="weapon-empty"><em>Drag melee weapons from the compendium.</em></div>
 					{{/unless}}
 					</div>

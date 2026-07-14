@@ -6788,3 +6788,45 @@ body > .ze-pause-root .ze-sat-inner {
   border-radius: 4px;
 }
 .slazero2 ::-webkit-scrollbar-thumb:hover { background: var(--sz2-yellow-dim); }
+
+/* ── V2.0.1 evaluation fixes ─────────────────────────────────────────────── */
+
+/* Push button: never wrap mid-word */
+.yze-push-button {
+  white-space: nowrap;
+  padding: 8px 14px;
+}
+
+/* Chat dice: even flow, no orphan wrap surprises */
+.yze-dice-display {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: flex-start;
+}
+
+/* GM toolbar chips in the Actor directory: one language, not a sticker sheet */
+#actors .directory-header button,
+#actors .header-actions button,
+.sla-dir-status-btn, .sla-dir-credit-btn, .sla-dir-ledger-btn, .sla-dir-threat-btn,
+.sla-dir-bpn-btn, .sla-dir-cond-btn, .sla-dir-groupnpc-btn, .sla-dir-finance-btn {
+  background: linear-gradient(180deg, #1d1d1d, #0a0a0a) !important;
+  border: 1px solid #2e2e2e !important;
+  border-radius: 3px !important;
+  color: #d8d8d0 !important;
+  font-family: "SLA Borg UI", sans-serif !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: border-color .15s, color .15s;
+}
+#actors .directory-header button:hover,
+#actors .header-actions button:hover {
+  border-color: #e3e300 !important;
+  color: #e3e300 !important;
+  box-shadow: 0 0 8px rgba(227, 227, 0, 0.25);
+}
+
+/* Natural weapon rows share the weapon-item look with a claw accent */
+.slazero2 .natural-weapon-item {
+  border-left: 3px solid #9a9a00;
+}
