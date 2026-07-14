@@ -1,0 +1,91 @@
+{
+  "id": "slazero2",
+  "title": "SLA Zero Two",
+  "description": "SLA Zero Two \u2014 the sequel system for SLA Industries on the Zero Engine ruleset. All the mechanics of Zero Engine v1.7.6 with a full presentation overhaul: custom dice, redesigned sheets, and cinematic chat cards.",
+  "version": "2.0.0",
+  "compatibility": {
+    "minimum": 13,
+    "verified": "14.359"
+  },
+  "authors": [
+    {
+      "name": "slaguru666"
+    }
+  ],
+  "scripts": [],
+  "esmodules": [
+    "slazero2.mjs"
+  ],
+  "styles": [
+    "styles/slazero2.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "socket": false,
+  "initiative": "@combat.initiative",
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "health",
+  "secondaryTokenAttribute": null,
+  "packs": [
+    {
+      "name": "sla-armors",
+      "label": "SLA Armors",
+      "path": "packs/sla-armors",
+      "type": "Item",
+      "system": "slazero2"
+    },
+    {
+      "name": "sla-drugs",
+      "label": "SLA Drugs & Consumables",
+      "path": "packs/sla-drugs",
+      "type": "Item",
+      "system": "slazero2"
+    },
+    {
+      "name": "sla-ebb-formulae",
+      "label": "SLA Ebb Formulae",
+      "path": "packs/sla-ebb-formulae",
+      "type": "Item",
+      "system": "slazero2"
+    },
+    {
+      "name": "sla-specialties",
+      "label": "SLA Specialties",
+      "path": "packs/sla-specialties",
+      "type": "Item",
+      "system": "slazero2"
+    },
+    {
+      "name": "sla-weapons",
+      "label": "SLA Weapons",
+      "path": "packs/sla-weapons",
+      "type": "Item",
+      "system": "slazero2"
+    },
+    {
+      "name": "sla-equipment",
+      "label": "SLA Equipment & Gear",
+      "path": "packs/sla-equipment",
+      "type": "Item",
+      "system": "slazero2"
+    },
+    {
+      "name": "sla-ammo",
+      "label": "SLA Ammunition",
+      "path": "packs/sla-ammo",
+      "type": "Item",
+      "system": "slazero2"
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/slaguru666/slazero2/main/system.json",
+  "download": "https://github.com/slaguru666/slazero2/archive/refs/heads/main.zip",
+  "url": "https://github.com/slaguru666/slazero2"
+}
