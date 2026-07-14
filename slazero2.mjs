@@ -4464,31 +4464,31 @@ Hooks.once("diceSoNiceReady", (dice3d) => {
   dice3d.addSystem({ id: "ze-stress-dice",    name: "SLA Zero Two — Stress Dice" });
 
   // ── Operative d6 (hazard yellow): numbered 1–5, hazard diamond on the 6 ────
-  // Face 1 keeps the facehugger mark — on a push, 1s are what you pick up again.
+  // Face 1 is a plain numeral — on a push, 1s are what you pick up again.
   dice3d.addDicePreset({
     type: "d6",
     labels: [
-      "systems/slazero2/assets/dice/alien/alien-dice-y1.png",
-      "systems/slazero2/assets/dice/alien/y2.png",
-      "systems/slazero2/assets/dice/alien/y3.png",
-      "systems/slazero2/assets/dice/alien/y4.png",
-      "systems/slazero2/assets/dice/alien/y5.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-y6.png",
+      "systems/slazero2/assets/dice/sla/op1.png",
+      "systems/slazero2/assets/dice/sla/op2.png",
+      "systems/slazero2/assets/dice/sla/op3.png",
+      "systems/slazero2/assets/dice/sla/op4.png",
+      "systems/slazero2/assets/dice/sla/op5.png",
+      "systems/slazero2/assets/dice/sla/op6.png",
     ],
     colorset: "ze-normal",
     system: "slazero2",
   });
 
-  // ── Stress d6 (black ink): WHITE FLASH-FRAME BANE on the 1, numbered 2–5, success 6 ─
+  // ── Stress d6 (black ink): WHITE SKULL FLASH-FRAME BANE on the 1, numbered 2–5, success 6 ─
   dice3d.addDicePreset({
     type: "d6",
     labels: [
-      "systems/slazero2/assets/dice/alien/alien-dice-r1.png",
-      "systems/slazero2/assets/dice/alien/b2.png",
-      "systems/slazero2/assets/dice/alien/b3.png",
-      "systems/slazero2/assets/dice/alien/b4.png",
-      "systems/slazero2/assets/dice/alien/b5.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-b6.png",
+      "systems/slazero2/assets/dice/sla/st1-bane.png",
+      "systems/slazero2/assets/dice/sla/st2.png",
+      "systems/slazero2/assets/dice/sla/st3.png",
+      "systems/slazero2/assets/dice/sla/st4.png",
+      "systems/slazero2/assets/dice/sla/st5.png",
+      "systems/slazero2/assets/dice/sla/st6.png",
     ],
     colorset: "ze-stress",
     system: "ze-stress-dice",
