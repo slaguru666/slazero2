@@ -1,10 +1,10 @@
 <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
   <!-- Top plate (widest) -->
-  <rect x="8" y="10" width="48" height="14" rx="2" fill="#1a1a1a"/>
+  <rect x="8" y="10" width="48" height="14" rx="2" fill="#0c0c0c"/>
   <!-- Middle plate -->
-  <rect x="10" y="27" width="44" height="13" rx="2" fill="#1a1a1a"/>
+  <rect x="10" y="27" width="44" height="13" rx="2" fill="#0c0c0c"/>
   <!-- Bottom plate -->
-  <rect x="12" y="43" width="40" height="13" rx="2" fill="#1a1a1a"/>
+  <rect x="12" y="43" width="40" height="13" rx="2" fill="#0c0c0c"/>
   <!-- Plate gaps (white lines) -->
   <rect x="8" y="24" width="48" height="3" fill="white"/>
   <rect x="10" y="40" width="44" height="3" fill="white"/>
@@ -13,6 +13,6 @@
   <circle cx="32" cy="17" r="2.5" fill="white"/>
   <circle cx="46" cy="17" r="2.5" fill="white"/>
   <!-- Side reinforcement bars -->
-  <rect x="8" y="10" width="4" height="46" rx="1" fill="#1a1a1a"/>
-  <rect x="52" y="10" width="4" height="46" rx="1" fill="#1a1a1a"/>
+  <rect x="8" y="10" width="4" height="46" rx="1" fill="#0c0c0c"/>
+  <rect x="52" y="10" width="4" height="46" rx="1" fill="#0c0c0c"/>
 </svg>

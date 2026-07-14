@@ -4433,12 +4433,12 @@ Hooks.once("diceSoNiceReady", (dice3d) => {
   // ── Colorsets ───────────────────────────────────────────────────────────────
   dice3d.addColorset({
     name: "ze-normal",
-    description: "SLA Zero Two — Operative Dice (hazard yellow)",
+    description: "SLA Zero Two — Operative Dice (bone-white ink)",
     category: "SLA Zero Two",
-    foreground: ["#e3e300"],
-    background: ["#e3e300"],
+    foreground: ["#f2f2ee"],
+    background: ["#f2f2ee"],
     outline: "#000000",
-    edge: "#8a8a00",
+    edge: "#b8b8b2",
     texture: "none",
     material: "metal",
     font: "SLA Borg UI",
@@ -4447,12 +4447,12 @@ Hooks.once("diceSoNiceReady", (dice3d) => {
 
   dice3d.addColorset({
     name: "ze-stress",
-    description: "SLA Zero Two — Stress Dice (black chrome)",
+    description: "SLA Zero Two — Stress Dice (black ink)",
     category: "SLA Zero Two",
-    foreground: ["#ffffff"],
+    foreground: ["#f2f2ee"],
     background: ["#111111"],
-    outline: "#cc1111",
-    edge: "#330000",
+    outline: "#e8e8e4",
+    edge: "#222222",
     texture: "none",
     material: "metal",
     font: "SLA Borg UI",
@@ -4479,7 +4479,7 @@ Hooks.once("diceSoNiceReady", (dice3d) => {
     system: "slazero2",
   });
 
-  // ── Stress d6 (black chrome): BLOOD-RED BANE on the 1, numbered 2–5, success 6 ─
+  // ── Stress d6 (black ink): WHITE FLASH-FRAME BANE on the 1, numbered 2–5, success 6 ─
   dice3d.addDicePreset({
     type: "d6",
     labels: [

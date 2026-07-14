@@ -1,9 +1,9 @@
 <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
   <!-- Flak vest: classic soft armor vest -->
-  <rect x="16" y="18" width="32" height="38" rx="3" fill="#1a1a1a"/>
+  <rect x="16" y="18" width="32" height="38" rx="3" fill="#0c0c0c"/>
   <!-- Shoulder straps -->
-  <rect x="14" y="8" width="10" height="12" rx="2" fill="#1a1a1a"/>
-  <rect x="40" y="8" width="10" height="12" rx="2" fill="#1a1a1a"/>
+  <rect x="14" y="8" width="10" height="12" rx="2" fill="#0c0c0c"/>
+  <rect x="40" y="8" width="10" height="12" rx="2" fill="#0c0c0c"/>
   <!-- Pouch columns (utility vest feel) -->
   <rect x="18" y="20" width="10" height="8" rx="1" fill="white"/>
   <rect x="36" y="20" width="10" height="8" rx="1" fill="white"/>

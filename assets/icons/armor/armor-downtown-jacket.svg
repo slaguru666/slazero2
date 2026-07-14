@@ -1,6 +1,6 @@
 <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
   <!-- Body: soft jacket trapezoid -->
-  <path d="M10,20 L6,58 L58,58 L54,20 C46,14 40,18 36,28 L32,36 L28,28 C24,18 18,14 10,20Z" fill="#1a1a1a"/>
+  <path d="M10,20 L6,58 L58,58 L54,20 C46,14 40,18 36,28 L32,36 L28,28 C24,18 18,14 10,20Z" fill="#0c0c0c"/>
   <!-- Left lapel cutout -->
   <path d="M10,20 L22,20 L32,36 L26,28 C22,22 16,16 10,20Z" fill="white"/>
   <!-- Right lapel cutout -->

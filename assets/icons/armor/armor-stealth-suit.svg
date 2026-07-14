@@ -1,9 +1,9 @@
 <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
   <!-- Sleek full-body suit silhouette -->
   <path d="M22,10 L16,14 L12,26 L10,58 L54,58 L52,26 L48,14 L42,10
-           C40,8 36,6 32,6 C28,6 24,8 22,10Z" fill="#1a1a1a"/>
+           C40,8 36,6 32,6 C28,6 24,8 22,10Z" fill="#0c0c0c"/>
   <!-- Hood/mask section -->
-  <ellipse cx="32" cy="10" rx="12" ry="8" fill="#1a1a1a"/>
+  <ellipse cx="32" cy="10" rx="12" ry="8" fill="#0c0c0c"/>
   <!-- Visor strip -->
   <path d="M22,10 Q32,5 42,10 Q40,14 32,14 Q24,14 22,10Z" fill="white"/>
   <!-- Suit seams (hexagonal pattern segments) -->
