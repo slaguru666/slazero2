@@ -91,7 +91,7 @@ class YZEDiceDialog extends Dialog {
             </div>
             <div class="form-group">
               <label>Total Dice:</label>
-              <div id="total-dice" style="font-size: 32px; font-weight: bold; text-align: center; color: #00d4ff; margin: 10px 0;">
+              <div id="total-dice" style="font-size: 32px; font-weight: bold; text-align: center; color: #e3e300; margin: 10px 0;">
                 ${baseDice}d6
               </div>
             </div>
@@ -4352,58 +4352,61 @@ Hooks.once("diceSoNiceReady", (dice3d) => {
   // ── Colorsets ───────────────────────────────────────────────────────────────
   dice3d.addColorset({
     name: "ze-normal",
-    description: "ZE Normal Dice — Yellow (Alien)",
+    description: "SLA Zero Two — Operative Dice (hazard yellow)",
     category: "SLA Zero Two",
     foreground: ["#e3e300"],
     background: ["#e3e300"],
     outline: "#000000",
+    edge: "#8a8a00",
     texture: "none",
-    material: "plastic",
+    material: "metal",
+    font: "SLA Borg UI",
     visibility: "visible"
   });
 
   dice3d.addColorset({
     name: "ze-stress",
-    description: "ZE Stress Dice — Black (Alien)",
+    description: "SLA Zero Two — Stress Dice (black chrome)",
     category: "SLA Zero Two",
     foreground: ["#ffffff"],
     background: ["#111111"],
-    outline: "#333333",
+    outline: "#cc1111",
+    edge: "#330000",
     texture: "none",
-    material: "plastic",
+    material: "metal",
+    font: "SLA Borg UI",
     visibility: "visible"
   });
 
   // ── Two systems — one per die type so presets don't overwrite each other ────
-  dice3d.addSystem({ id: "slazero2",       name: "SLA Zero Two — Normal Dice" }, "preferred");
+  dice3d.addSystem({ id: "slazero2",       name: "SLA Zero Two — Operative Dice" }, "preferred");
   dice3d.addSystem({ id: "ze-stress-dice",    name: "SLA Zero Two — Stress Dice" });
 
-  // ── Normal d6: Alien yellow dice (system: slazero2) ──────────────────────
-  // Face 1 = skull (bane), 2-5 = blank, 6 = alien success symbol
+  // ── Operative d6 (hazard yellow): numbered 1–5, hazard diamond on the 6 ────
+  // Face 1 keeps the facehugger mark — on a push, 1s are what you pick up again.
   dice3d.addDicePreset({
     type: "d6",
     labels: [
       "systems/slazero2/assets/dice/alien/alien-dice-y1.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-y0.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-y0.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-y0.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-y0.png",
+      "systems/slazero2/assets/dice/alien/y2.png",
+      "systems/slazero2/assets/dice/alien/y3.png",
+      "systems/slazero2/assets/dice/alien/y4.png",
+      "systems/slazero2/assets/dice/alien/y5.png",
       "systems/slazero2/assets/dice/alien/alien-dice-y6.png",
     ],
     colorset: "ze-normal",
     system: "slazero2",
   });
 
-  // ── Stress d6: Alien black dice (system: ze-stress-dice) ────────────────────
-  // Face 1-5 = blank, 6 = success symbol
+  // ── Stress d6 (black chrome): BLOOD-RED BANE on the 1, numbered 2–5, success 6 ─
   dice3d.addDicePreset({
     type: "d6",
     labels: [
-      "systems/slazero2/assets/dice/alien/alien-dice-b0.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-b0.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-b0.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-b0.png",
-      "systems/slazero2/assets/dice/alien/alien-dice-b0.png",
+      "systems/slazero2/assets/dice/alien/alien-dice-r1.png",
+      "systems/slazero2/assets/dice/alien/b2.png",
+      "systems/slazero2/assets/dice/alien/b3.png",
+      "systems/slazero2/assets/dice/alien/b4.png",
+      "systems/slazero2/assets/dice/alien/b5.png",
       "systems/slazero2/assets/dice/alien/alien-dice-b6.png",
     ],
     colorset: "ze-stress",
@@ -8954,8 +8957,8 @@ Hooks.on('renderActorDirectory', (app, html) => {
 
     // ── SLA GM Tool buttons ─────────────────────────────────────────────────
     const gmToolDefs = [
-      { cls: 'sla-dir-status-btn',  icon: 'fas fa-clipboard-list',  label: 'PC Status',    color: '#00d4ff', fn: () => SLAGMStatusWindow.open() },
-      { cls: 'sla-dir-credit-btn',  icon: 'fas fa-credit-card',     label: 'Credits',      color: '#00d4ff', fn: () => SLACreditDistributionTool.open() },
+      { cls: 'sla-dir-status-btn',  icon: 'fas fa-clipboard-list',  label: 'PC Status',    color: '#e3e300', fn: () => SLAGMStatusWindow.open() },
+      { cls: 'sla-dir-credit-btn',  icon: 'fas fa-credit-card',     label: 'Credits',      color: '#e3e300', fn: () => SLACreditDistributionTool.open() },
       { cls: 'sla-dir-ledger-btn',  icon: 'fas fa-book-open',       label: 'Ledger',       color: '#aa88ff', fn: () => SLAShiftLedger.open() },
       { cls: 'sla-dir-threat-btn',  icon: 'fas fa-skull',           label: 'Threats',      color: '#ff4444', fn: () => SLANPCThreatBoard.open() },
       { cls: 'sla-dir-bpn-btn',     icon: 'fas fa-clipboard-check', label: 'BPN',          color: '#ffcc00', fn: () => SLABPNTracker.open() },
