@@ -2,7 +2,7 @@
   "id": "slazero2",
   "title": "SLA Zero Two",
   "description": "SLA Zero Two \u2014 the sequel system for SLA Industries on the Zero Engine ruleset. All the mechanics of Zero Engine v1.7.6 with a full presentation overhaul: custom dice, redesigned sheets, and cinematic chat cards.",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "compatibility": {
     "minimum": 13,
     "verified": "14.359"
